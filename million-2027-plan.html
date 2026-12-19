@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>$1M agency plan 2027</title>
+<meta name="claude:search" content="A one-year growth plan for an e-commerce agency going from $20k to about $149k in monthly revenue in 2027. It shows monthly revenue targets by service line as stacked bars, offers and pricing, lead channel targets with funnel numbers, a project list, hiring, budget, a brand launch timeline and a weekly scorecard. Also called a business plan, revenue roadmap or growth playbook.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0f1217);--ink:light-dark(#10131a,#e9ecf1);--mute:light-dark(#5a6270,#9aa3b1);
+--line:light-dark(#dfe3e9,#262c36);--soft:light-dark(#f2f6fb,#161b23);
+--pr:light-dark(#0b4f8a,#6aa8e6);--pr2:light-dark(#79a6d8,#3c6a9c);--cm:light-dark(#c1121f,#ff5c66);--cm2:light-dark(#eb9aa0,#8e3a40);--gy:light-dark(#b7bdc6,#4a525e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Literata,Georgia,serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,60px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.05;margin:0 0 14px;font-weight:700;color:var(--pr)}
+h2{font-size:clamp(24px,3vw,34px);line-height:1.12;margin:0 0 10px;font-weight:700}
+h3{font-size:19px;margin:0 0 6px}
+p{margin:0 0 12px;max-width:70ch}
+.lead{font-size:18px;color:var(--mute)}
+.mute{color:var(--mute)}.small{font-size:14px}
+b.cm,.cm{color:var(--cm)}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .scroll{display:flex;gap:4px;padding:6px max(5vw,16px);white-space:nowrap}
+nav a{flex:none;color:var(--ink);text-decoration:none;font-size:14px;padding:10px 12px;border-radius:8px;min-height:44px;display:inline-flex;align-items:center}
+nav a:hover,nav a:focus-visible{background:var(--soft);outline:2px solid var(--pr)}
+.scroll{overflow-x:auto}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,4vw,56px);align-items:end}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 24px;margin-top:22px}
+.fig b{display:block;font-size:clamp(28px,3.4vw,40px);line-height:1;color:var(--pr)}
+.fig.hot b{color:var(--cm)}
+.fig span{font-size:14px;color:var(--mute)}
+.chart{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:6px;align-items:end;height:min(46vh,380px);border-bottom:2px solid var(--ink);padding-top:28px}
+.col{display:flex;flex-direction:column-reverse;height:100%;position:relative}
+.col i{display:block;width:100%}
+.col em{position:absolute;left:50%;transform:translateX(-50%);font-style:normal;font-size:13px;font-weight:600;white-space:nowrap}
+.mo{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:6px;font-size:13px;color:var(--mute);text-align:center;margin-top:6px}
+.key{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;margin-top:12px}
+.key span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px;background:var(--c)}
+.goal{position:absolute;left:0;right:0;border-top:2px dashed var(--cm)}
+.alt{background:var(--soft)}
+.blue{background:var(--pr);color:#fff}.blue h2,.blue h3{color:#fff}.blue .mute{color:#d6e5f5}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;font-size:14px;color:var(--mute)}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+tr.tot td{font-weight:700;border-top:2px solid var(--ink)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:24px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:18px}
+.alt .card{border-color:transparent}
+.price{font-size:26px;font-weight:700;color:var(--pr);line-height:1.1;margin:4px 0 8px}
+ul{margin:0;padding-left:20px}li{margin:3px 0}
+.bars{display:grid;gap:10px}
+.bar{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr) 4.5em;gap:10px;align-items:center;font-size:15px}
+.bar div{height:22px;background:var(--line);border-radius:4px;overflow:hidden}
+.bar div i{display:block;height:100%;background:var(--pr)}
+.bar.hot div i{background:var(--cm)}
+.bar .n{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:0;border-top:3px solid var(--pr)}
+.step{padding:16px 16px 16px 0;border-right:1px solid var(--line);padding-left:16px}
+.step:first-child{padding-left:0}
+.step .q{font-weight:700;color:var(--pr);font-size:15px}
+.step .t{font-size:30px;font-weight:700;line-height:1.1;margin:2px 0 8px}
+.step:last-child .t{color:var(--cm)}
+.tag{display:inline-block;font-size:13px;padding:1px 8px;border-radius:99px;background:var(--soft);color:var(--pr);font-weight:600;white-space:nowrap}
+.warn{border-left:3px solid var(--cm);padding:4px 0 4px 14px}
+details{margin-top:16px}summary{cursor:pointer;min-height:44px;display:flex;align-items:center}
+footer{font-size:14px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}.col em{font-size:11px}.chart,.mo{gap:3px}.step{border-right:0;padding-left:0;border-bottom:1px solid var(--line)}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<section class="band" id="top">
+ <div class="in hero">
+  <div>
+   <h1>$1M in 2027: grow from $20k to $149k a month</h1>
+   <p class="lead">Services alone add up to $1.006M across the year. The new e-commerce brand, launching in July, is extra on top. To get there you need about 13 new clients a month from 7 lead channels, not 1.</p>
+   <div class="figs">
+    <div class="fig"><b>$1.006M</b><span>2027 service revenue (target)</span></div>
+    <div class="fig hot"><b>$149k</b><span>December 2027 monthly revenue ($135k services + $14k brand), up from $20k</span></div>
+    <div class="fig"><b>~110</b><span>retainer clients by December (now about 20)</span></div>
+    <div class="fig"><b>7</b><span>lead channels live by April (now only Upwork)</span></div>
+   </div>
+  </div>
+  <div>
+   <div class="chart" id="chart"></div>
+   <div class="mo" id="months"></div>
+   <div class="key" id="key"></div>
+  </div>
+ </div>
+</section>
+
+<nav><div class="scroll">
+ <a href="#math">Revenue math</a><a href="#offers">Offers &amp; pricing</a><a href="#collab">Collab program</a><a href="#channels">Lead channels</a><a href="#roadmap">Quarterly roadmap</a><a href="#projects">Projects</a><a href="#team">Team</a><a href="#budget">Budget</a><a href="#brand">E-com brand</a><a href="#scorecard">Weekly scorecard</a><a href="#risks">Risks</a>
+</div></nav>
+
+<section class="band" id="math">
+ <div class="in">
+  <h2>Revenue math: TikTok Shop stays the core, 3 new lines add $400k</h2>
+  <p>Monthly targets in thousands of dollars. TikTok Shop management grows from $25k to $78k; Amazon, Meta ads and the affiliate program are new money. Client counts assume about $1,100 a month per TikTok Shop client, $1,200 per Amazon client, $900 per Meta client and $250 per collab package.</p>
+  <div class="scroll"><table id="revtab"></table></div>
+  <p class="small mute" style="margin-top:10px">Starting point taken as $20k a month from about 20 retainers. Figures are agency revenue; your take-home depends on each agency's partner split. If the ramp runs 3 months late you still land near $700k, more than 2.5x 2026.</p>
+  <h3 style="margin-top:28px">Active clients needed at each quarter end</h3>
+  <div class="scroll"><table id="clitab"></table></div>
+ </div>
+</section>
+
+<section class="band alt" id="offers">
+ <div class="in">
+  <h2>Offers &amp; pricing: sell bundles, raise the standard rate in Q2</h2>
+  <p>Every existing client gets an Amazon or Meta offer in January. That is the fastest $9k of the year: no new leads needed.</p>
+  <div class="grid3" id="offerlist"></div>
+  <p class="small mute" style="margin-top:14px">Raise the standard TikTok Shop retainer for <b>new</b> clients from $1,000 to $1,250 on April 1, once 15 case studies are live. Keep partner and referral rates as agreed.</p>
+ </div>
+</section>
+
+<section class="band" id="collab">
+ <div class="in grid2">
+  <div>
+   <h2>Affiliate Collab Program: turn your 100 brands into a product</h2>
+   <p>Creators pay <b>$20 per verified brand collaboration</b> delivered within 60 days. Each collab means the brand approves the creator, ships a free sample, and offers 10 to 20% commission. Only verified collabs are billed; anything not delivered in 60 days is refunded.</p>
+   <h3>Packages</h3>
+   <ul>
+    <li><b>Starter:</b> 10 collabs, $200</li>
+    <li><b>Growth:</b> 25 collabs, $450 ($18 each)</li>
+    <li><b>Pro:</b> 50 collabs, $800 ($16 each) plus a monthly strategy call</li>
+   </ul>
+   <h3 style="margin-top:18px">Why brands say yes</h3>
+   <p>You hand them pre-screened creators who already sell, for free. It also makes your retainer clients' affiliate numbers better, which helps retention.</p>
+   <h3>How to run it</h3>
+   <ul>
+    <li>Screen creators first: minimum followers, past GMV, niche fit. Reject weak ones; it protects the brands.</li>
+    <li>Cap each brand at about 30 new creators a month, and grow the brand list from 100 to 250 by September.</li>
+    <li>Proof of collab = target-collab invite accepted plus sample shipped. Log every one in a sheet the creator can see.</li>
+    <li>One coordinator (VA) delivers about 400 collabs a month using Reacher or the Affiliate Center.</li>
+    <li>Upsell: creators who sell well get a monthly coaching plan later in the year.</li>
+   </ul>
+  </div>
+  <div class="card">
+   <h3>Program targets</h3>
+   <div class="bars" id="collabbars"></div>
+   <p class="small mute" style="margin-top:14px">Buyers per month at about $250 average. Funnel: 1,000 creator DMs a month plus 1 TikTok a day for affiliates → about 5% buy.</p>
+   <p class="warn small">Sell it as a matchmaking service you deliver, never as access to TikTok features or guaranteed sales. Check the brands' and TikTok Shop's affiliate rules before launch.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band alt" id="channels">
+ <div class="in">
+  <h2>Lead channels: Upwork stays first, but stops being the only door</h2>
+  <p>New clients per month from each channel. Q3 and Q4 aim above the ~13 a month the math needs, as a buffer for churn and slow months.</p>
+  <div class="scroll"><table id="chtab"></table></div>
+  <h3 style="margin-top:30px">Monthly activity and funnel at full speed</h3>
+  <div class="scroll"><table class="stack" id="funtab"></table></div>
+ </div>
+</section>
+
+<section class="band" id="roadmap">
+ <div class="in">
+  <h2>Quarterly roadmap: monthly revenue at the end of each quarter</h2><p class="small mute">Totals include the brand from July ($6k in September, $14k in December).</p>
+  <div class="steps" id="steps"></div>
+ </div>
+</section>
+
+<section class="band alt" id="projects">
+ <div class="in">
+  <h2>Projects: 16 projects, each with an owner and one number</h2>
+  <p>Put a name in each Owner cell this week. A project without a named owner does not start.</p>
+  <div class="scroll"><table class="stack" id="projtab"></table></div>
+ </div>
+</section>
+
+<section class="band" id="team">
+ <div class="in grid2">
+  <div>
+   <h2>Team: 9 hires, and you stop being the only closer</h2>
+   <p>Today you take every sales call. At 15 calls a week that caps growth. Hire a closer in March and aim to take no more than 30% of calls by June.</p>
+   <p>Keep one account manager for every 8 to 10 clients: at ~110 clients that is about 11 to 14 managers across both agencies.</p>
+  </div>
+  <div class="scroll"><table class="stack" id="hiretab"></table></div>
+ </div>
+</section>
+
+<section class="band alt" id="budget">
+ <div class="in grid2">
+  <div>
+   <h2>Budget: about $7k a month to grow, under 12% of Q2 revenue</h2>
+   <p>Lead costs and new salaries at full speed (from Q2). Salaries are estimates for Pakistan-based hires; change them to your real numbers.</p>
+   <p>Rule: if a channel brings no client after 90 days at full activity, cut its spend and move it to the best channel.</p>
+  </div>
+  <div class="card"><div class="bars" id="budbars"></div><p style="margin:14px 0 0"><b>Total: <span id="budtot"></span> a month</b></p></div>
+ </div>
+</section>
+
+<section class="band blue" id="brand">
+ <div class="in">
+  <h2>E-commerce brand: research in March, launch on TikTok Shop in July</h2>
+  <p class="mute">Use your own playbook: 50 to 100 affiliates in month 1, 20 videos before ads, ads from week 3 or 4. Your 100-brand network and creator list are an unfair advantage here.</p>
+  <div class="steps" id="brandsteps" style="border-top-color:#fff"></div>
+  <div class="grid3" style="margin-top:24px">
+   <div><h3>Start budget</h3><p class="mute">$8k to $12k inventory, $3k samples and first ads. Pay for it from agency profit, never from client cash flow.</p></div>
+   <div><h3>Revenue target</h3><p class="mute">$2k in July rising to $14k in December, $44k in 2027. Counted outside the $1M service goal.</p></div>
+   <div><h3>Product rules</h3><p class="mute">Price $25 to $45, light to ship, repeat purchase, a niche your agency already wins in (Kalodata check).</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="scorecard">
+ <div class="in grid2">
+  <div>
+   <h2>Weekly scorecard: review every Monday</h2>
+   <p>Targets per week at Q2 pace. Red if under 80% of target two weeks running.</p>
+   <div class="scroll"><table id="sctab"></table></div>
+  </div>
+  <div>
+   <h3>Your week as CEO</h3>
+   <div class="scroll"><table class="stack" id="weektab"></table></div>
+  </div>
+ </div>
+</section>
+
+<section class="band alt" id="risks">
+ <div class="in">
+  <h2>Risks: the 6 things most likely to stop the plan</h2>
+  <div class="grid3" id="risklist"></div>
+ </div>
+</section>
+
+<footer class="band"><div class="in mute">Plan made December 19, 2026. All figures are targets, not guarantees. Update the actuals monthly and move the targets once a quarter.</div></footer>
+
+<script>
+{
+const M=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const L=[
+ {n:'TikTok Shop management',c:'--pr',avg:1.1,v:[25,29,33,38,43,48,53,58,63,68,73,78]},
+ {n:'Amazon services',c:'--pr2',avg:1.2,v:[1,3,6,9,12,15,17,19,21,23,25,27]},
+ {n:'Meta ads',c:'--cm',avg:0.9,v:[1,3,5,6,7,8,9,10,11,12,13,14]},
+ {n:'Affiliate Collab Program',c:'--cm2',avg:0.25,v:[2,4,6,8,9,10,11,12,13,14,15,16]},
+ {n:'E-com brand (extra)',c:'--gy',v:[0,0,0,0,0,0,2,4,6,8,10,14]}];
+const sum=a=>a.reduce((x,y)=>x+y,0);
+const svc=M.map((_,i)=>sum(L.slice(0,4).map(l=>l.v[i])));
+const all=M.map((_,i)=>sum(L.map(l=>l.v[i])));
+const max=160;
+const $=id=>document.getElementById(id);
+
+$('chart').innerHTML=M.map((m,i)=>`<div class="col">${L.map(l=>`<i style="height:${l.v[i]/max*100}%;background:var(${l.c})"></i>`).join('')}<em style="bottom:calc(${all[i]/max*100}% + 2px)">${all[i]}</em></div>`).join('');
+$('months').innerHTML=M.map(m=>`<span>${m}</span>`).join('');
+$('key').innerHTML=L.map(l=>`<span style="--c:var(${l.c})">${l.n}</span>`).join('')+'<span class="mute">Bar labels: $k per month</span>';
+
+const k=n=>n.toLocaleString('en-US');
+$('revtab').innerHTML=`<thead><tr><th>Line ($k)</th>${M.map(m=>`<th class="n">${m}</th>`).join('')}<th class="n">2027</th></tr></thead><tbody>`+
+ L.map(l=>`<tr><td>${l.n}</td>${l.v.map(x=>`<td class="n">${x}</td>`).join('')}<td class="n"><b>${k(sum(l.v))}</b></td></tr>`).join('')+
+ `<tr class="tot"><td>Services total</td>${svc.map(x=>`<td class="n">${x}</td>`).join('')}<td class="n cm">${k(sum(svc))}</td></tr>`+
+ `<tr><td>With brand</td>${all.map(x=>`<td class="n">${x}</td>`).join('')}<td class="n">${k(sum(all))}</td></tr></tbody>`;
+
+const Q=[2,5,8,11];
+const cl=L.slice(0,4).map(l=>({n:l.n,u:l===L[3]?'packages / mo':'clients',q:Q.map(i=>Math.round(l.v[i]/l.avg))}));
+$('clitab').innerHTML=`<thead><tr><th>Line</th><th class="n">Mar</th><th class="n">Jun</th><th class="n">Sep</th><th class="n">Dec</th></tr></thead><tbody>`+
+ cl.map(c=>`<tr><td>${c.n} <span class="mute small">(${c.u})</span></td>${c.q.map(x=>`<td class="n">${x}</td>`).join('')}</tr>`).join('')+'</tbody>';
+
+const O=[
+ {t:'TikTok Shop A to Z',p:'$1,000 / mo',d:['Standard retainer, $1,250 for new clients from April','Setup $50 per product, Shopify integration','Big brands: $1,500 plus 3 to 5% of GMV above baseline']},
+ {t:'Amazon growth',p:'$1,200 / mo',d:['Account management plus PPC','Listing optimization $150 per ASIN','Launch package $1,500 one time','Easy upsell: you launched 50+ Amazon brands']},
+ {t:'Meta ads',p:'$900 / mo',d:['Management fee, plus 10% of spend above $5k','Creative pack $300 for 6 ads','Pairs with Shopify and TikTok Shop clients']},
+ {t:'Omnichannel bundle',p:'$2,500 / mo',d:['TikTok Shop plus Amazon plus Meta','Saves the client about $600 a month','Target: 20% of new clients on the bundle by Q3']},
+ {t:'Affiliate Collab Program',p:'$20 / collab',d:['Sold to TikTok Shop affiliates and creators','Packages $200, $450, $800','Delivered from your brand network']},
+ {t:'Annual contract',p:'2 months free',d:['Pay 12, get 14 months','Offered at month 3 to happy clients','Cuts churn and brings cash early']}];
+$('offerlist').innerHTML=O.map(o=>`<div class="card"><h3>${o.t}</h3><div class="price">${o.p}</div><ul>${o.d.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+
+const cb=[['Q1 (beta in Jan)',24],['Q2',40],['Q3',52],['Q4',64]];
+$('collabbars').innerHTML=cb.map((b,i)=>`<div class="bar${i==3?' hot':''}"><span>${b[0]}</span><div><i style="width:${b[1]/64*100}%"></i></div><span class="n">${b[1]}</span></div>`).join('');
+
+const C=[
+ ['Upwork (all 9 accounts)',[5,6,6,6]],['LinkedIn',[1,2,2,2]],['Cold email',[0,2,3,3]],['Cold calling',[1,1,2,2]],
+ ['Meta ads for the agency',[0,1,2,2]],['YouTube and TikTok content',[0,1,1,1]],['Referrals and brand network',[1,1,2,2]]];
+const ct=[0,1,2,3].map(q=>sum(C.map(c=>c[1][q])));
+$('chtab').innerHTML=`<thead><tr><th>Channel</th><th class="n">Q1</th><th class="n">Q2</th><th class="n">Q3</th><th class="n">Q4</th></tr></thead><tbody>`+
+ C.map(c=>`<tr><td>${c[0]}</td>${c[1].map(x=>`<td class="n">${x}</td>`).join('')}</tr>`).join('')+
+ `<tr class="tot"><td>New clients per month</td>${ct.map(x=>`<td class="n">${x}</td>`).join('')}</tr></tbody>`;
+
+const F=[
+ ['Upwork','Jan','Reactivate the 4 idle accounts; 20 proposals a day across 9 accounts (600 a month)','600 proposals → 60 replies → 25 calls → 6 clients','$450 connects'],
+ ['LinkedIn','Now','1 text post a day; 20 connection requests and 30 follow-up messages a day','600 requests → 210 accepted → 40 talks → 8 calls → 2 clients','$100 Sales Navigator'],
+ ['Cold email','Buy domains Jan 5, send from Feb 2','4 domains, 10 inboxes, 30 emails per inbox a day to Amazon, Shopify and weak TikTok Shop brands (US, UK)','6,000 emails → 150 replies → 30 interested → 12 calls → 3 clients','$400 tools and data'],
+ ['Cold calling','Feb','1 caller, 80 dials a day to brands from the email list','1,600 dials → 160 talks → 12 meetings → 2 clients','$500 caller, $150 dialer'],
+ ['Meta ads for the agency','Apr','Lead form ads with case-study videos, US e-commerce owners','$2,000 → ~55 leads → 15 calls → 2 clients','$2,000 ad spend'],
+ ['YouTube and TikTok','Now','1 YouTube video a day (A to Z TikTok Shop series), 1 TikTok a day, CTA to a call','~10 inbound leads a month by Q3 → 1 to 2 clients','$350 editor'],
+ ['Referrals and brands','Jan','Ask every happy client at month 2; 10% of first 3 months to referrers; partner agencies','1 to 2 clients','Referral fees only']];
+$('funtab').innerHTML=`<thead><tr><th>Channel</th><th>Starts</th><th>Activity each month</th><th>Funnel</th><th>Cost / mo</th></tr></thead><tbody>`+
+ F.map(r=>`<tr>${r.map((x,i)=>`<td>${i==0?'<b>'+x+'</b>':x}</td>`).join('')}</tr>`).join('')+'</tbody>';
+
+const S=[
+ ['Q1 · Jan to Mar','$50k','Quick cash and foundations',['Upsell Amazon and Meta to every client','Reactivate 4 Upwork accounts','Launch Collab Program beta','Cold email infrastructure and warm-up','Hire caller, Amazon and Meta specialists','US LLC (Texas) and TikTok Shop Partner application','15 case studies, 1 sales deck']],
+ ['Q2 · Apr to Jun','$81k','Scale outbound',['All 7 channels live','Meta ads for the agency from April','New-client price $1,250','Closer takes 70% of calls by June','Omnichannel bundle launched','Brand: sourcing and samples']],
+ ['Q3 · Jul to Sep','$114k','Systems and brand launch',['Claude + Make reporting for every client','Brand live on TikTok Shop in July','Annual contracts offered','Brand list grows to 250 for collabs','Churn under 6% a month']],
+ ['Q4 · Oct to Dec','$149k','Peak season',['Holiday and Black Friday plans for every client','Performance fees from Q4 GMV','Brand on Amazon','Plan 2028 from real numbers']]];
+$('steps').innerHTML=S.map(s=>`<div class="step"><div class="q">${s[0]}</div><div class="t">${s[1]}</div><h3>${s[2]}</h3><ul class="small">${s[3].map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+
+const P=[
+ ['Upwork engine','Sales','Jan 1 to Jan 31, then ongoing','9 accounts live, 600 proposals a month'],
+ ['Client upsell sprint','You','Jan 2 to Feb 28','6 upsells, +$9k a month'],
+ ['Affiliate Collab Program','Collab coordinator','Beta Jan 5, public Feb 1','24 packages a month by March'],
+ ['Cold email system','Email operator','Domains Jan 5, sending Feb 2','6,000 emails a month by March'],
+ ['Cold calling desk','Caller','Hire Jan, live Feb 1','1,600 dials a month'],
+ ['LinkedIn growth','You + Claude','Daily, ongoing','30 posts and 600 requests a month, 2 clients'],
+ ['YouTube and TikTok content','You + editor','Daily from Jan 1','25 YouTube videos and 30 TikToks a month'],
+ ['Amazon service line','Amazon lead','Hire Jan, packages Feb 1','23 clients by December'],
+ ['Meta ads service line','Media buyer','Hire Jan, packages Feb 1','16 clients by December'],
+ ['Meta ads for the agency','Media buyer','Apr 1','Cost per lead under $40'],
+ ['US LLC and TikTok Shop Partner','You','Jan to Mar','LLC formed, partner application sent'],
+ ['Case studies and sales assets','Ops','Jan to Feb','15 case studies, deck, pricing page'],
+ ['Closer and sales process','You','Hire March','You on 30% of calls or fewer by June'],
+ ['Automation and reporting','Ops + Claude','Apr to Sep','Weekly client reports automated'],
+ ['E-commerce brand','You','Research Mar, launch Jul','$14k in December'],
+ ['Retention and annual contracts','Account leads','Jul to Dec','Churn under 6% a month, 20 annual deals']];
+$('projtab').innerHTML=`<thead><tr><th>#</th><th>Project</th><th>Owner</th><th>Dates</th><th>Number to hit</th></tr></thead><tbody>`+
+ P.map((p,i)=>`<tr><td>${i+1}</td><td><b>${p[0]}</b></td><td>${p[1]}</td><td>${p[2]}</td><td>${p[3]}</td></tr>`).join('')+'</tbody>';
+
+const H=[['Collab coordinator (VA)','Jan'],['Video editor','Jan'],['Cold caller','Jan'],['Cold email operator','Jan'],['Amazon PPC specialist','Jan'],['Meta media buyer','Jan'],['Sales closer','Mar'],['Second Amazon specialist','May'],['Account managers','1 per 8 to 10 new clients']];
+$('hiretab').innerHTML=`<thead><tr><th>Role</th><th>When</th></tr></thead><tbody>`+H.map(h=>`<tr><td>${h[0]}</td><td><span class="tag">${h[1]}</span></td></tr>`).join('')+'</tbody>';
+
+const B=[['Meta ads for the agency',2000],['New salaries (6 roles)',3800],['Upwork connects',450],['Cold email tools',400],['Dialer',150],['LinkedIn Sales Navigator',100],['Lead data (Apollo)',100],['Content tools',50]];
+const bt=sum(B.map(b=>b[1]));
+$('budbars').innerHTML=B.map((b,i)=>`<div class="bar${i==0?' hot':''}"><span>${b[0]}</span><div><i style="width:${b[1]/3800*100}%"></i></div><span class="n">$${k(b[1])}</span></div>`).join('');
+$('budtot').textContent='$'+k(bt);
+
+const BS=[['Mar to Apr','Research','Pick 1 product with Kalodata; 3 backups'],['May','Source','Order samples, test, brand and packaging'],['June','Prepare','Inventory lands, listings, seed 50 creators'],['July','Launch','100 affiliates, 20 videos, ads from week 3'],['Sep to Dec','Scale','Add Amazon, Black Friday push, $14k month']];
+$('brandsteps').innerHTML=BS.map(s=>`<div class="step" style="border-right-color:rgba(255,255,255,.25)"><div class="q" style="color:#d6e5f5">${s[0]}</div><div class="t" style="color:#fff;font-size:24px">${s[1]}</div><p class="small" style="color:#e8f0f9">${s[2]}</p></div>`).join('');
+
+const SC=[['Upwork proposals',150],['LinkedIn requests',140],['Cold emails sent',1500],['Dials',400],['Sales calls booked',15],['Sales calls held',12],['New clients',3],['New monthly revenue','$3.5k'],['Lost monthly revenue','under $1k'],['Collab packages sold',10],['YouTube videos',6],['LinkedIn posts',7]];
+$('sctab').innerHTML=`<thead><tr><th>Metric</th><th class="n">Target / week</th></tr></thead><tbody>`+SC.map(s=>`<tr><td>${s[0]}</td><td class="n">${typeof s[1]=='number'?k(s[1]):s[1]}</td></tr>`).join('')+'</tbody>';
+
+const W=[['Monday','Scorecard review, pipeline, team targets'],['Every day','2 hours sales calls, 30 minutes LinkedIn'],['Tue and Thu','Batch-record 3 YouTube videos and TikToks'],['Wednesday','Upwork and outbound review, fix weakest channel'],['Friday','Client check-ins and upsells'],['Saturday','Hiring, training, brand project'],['Sunday','Off']];
+$('weektab').innerHTML=`<thead><tr><th>Day</th><th>Focus</th></tr></thead><tbody>`+W.map(w=>`<tr><td><b>${w[0]}</b></td><td>${w[1]}</td></tr>`).join('')+'</tbody>';
+
+const R=[
+ ['Upwork rules','Running many accounts can break Upwork terms. Make sure each account is a real person or an agency profile with real members, so one ban does not hit all of them.'],
+ ['You as the bottleneck','Every call and onboarding runs through you today. Hire the closer in March and write onboarding SOPs.'],
+ ['Delivery quality','Growth fails if results drop. Hold 1 account manager per 8 to 10 clients and review client health weekly.'],
+ ['Collab program trust','Charge only for verified collabs, screen creators, cap per brand. One bad batch can cost you brand access.'],
+ ['Cold email deliverability and law','Warm domains 3 weeks, never send from your main domain, include an opt-out (CAN-SPAM in the US, PECR and GDPR in the UK).'],
+ ['Brand cash','Inventory can eat agency cash. Set a hard brand budget and keep 3 months of payroll in reserve.']];
+$('risklist').innerHTML=R.map(r=>`<div class="card"><h3>${r[0]}</h3><p class="small" style="margin:0">${r[1]}</p></div>`).join('');
+}
+</script>
+</body>
+</html>

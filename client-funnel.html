@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ClickElevate full-funnel system</title>
+<meta name="claude:search" content="ClickElevate's client-facing explainer of a full-funnel e-commerce growth system across TikTok Shop, Amazon and Meta ads. It shows anonymised client results, a stacked funnel graphic from shop foundation to retention, what happens at each stage and the numbers tracked, a worked funnel math example, how the three channels feed each other, a 90-day plan and ways to work together. Also called a sales funnel, growth roadmap or agency pitch page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0f1217);--ink:light-dark(#10131a,#e9ecf1);--mute:light-dark(#5a6270,#9aa3b1);
+--line:light-dark(#dfe3e9,#262c36);--soft:light-dark(#f2f6fb,#161b23);
+--pr:light-dark(#0b4f8a,#6aa8e6);--cm:light-dark(#c1121f,#ff5c66)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Literata,Georgia,serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,60px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.05;margin:0 0 14px;color:var(--pr)}
+h2{font-size:clamp(24px,3vw,34px);line-height:1.12;margin:0 0 10px}
+h3{font-size:19px;margin:0 0 6px}
+p{margin:0 0 12px;max-width:70ch}
+ul{margin:0;padding-left:20px}li{margin:3px 0}
+.lead{font-size:18px;color:var(--mute)}
+.mute{color:var(--mute)}.small{font-size:14px}
+.alt{background:var(--soft)}
+.blue{background:var(--pr);color:#fff}.blue h2,.blue h3{color:#fff}.blue .mute{color:#d6e5f5}
+:root[data-theme=dark] .blue,.blue{--pr2:#0b4f8a}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .scroll{display:flex;gap:4px;padding:6px max(5vw,16px);white-space:nowrap;overflow-x:auto}
+nav a{flex:none;color:var(--ink);text-decoration:none;font-size:14px;padding:10px 12px;border-radius:8px;min-height:44px;display:inline-flex;align-items:center}
+nav a:hover,nav a:focus-visible{background:var(--soft);outline:2px solid var(--pr)}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,4vw,56px);align-items:center}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
+.fun{display:grid;gap:6px}
+.lay{margin:0 auto;color:#fff;border-radius:6px;padding:10px 16px;display:grid;grid-template-columns:minmax(0,1fr);gap:2px}
+.lay b{font-size:17px}.lay span{font-size:13px;opacity:.9;font-weight:600}
+.lay small{font-size:13px;opacity:.85;line-height:1.35}
+@media(max-width:520px){.lay{width:100%!important}}
+.chans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:20px}
+@media(max-width:760px){.chans{grid-template-columns:minmax(0,1fr)}}
+.ch{padding:20px;border:1px solid var(--line);position:relative;background:var(--bg)}
+.ch .r{font-size:14px;font-weight:700;color:var(--cm)}
+.ch .big{font-size:26px;font-weight:700;color:var(--pr);line-height:1.1;margin:2px 0 8px}
+.stages{display:grid;gap:14px}
+.st{display:grid;grid-template-columns:3.2em minmax(0,1fr) minmax(0,1fr);gap:8px 22px;padding:18px 0;border-top:1px solid var(--line)}
+.st .k{font-size:34px;font-weight:700;color:var(--pr);line-height:1}
+.st:last-child .k{color:var(--cm)}
+.st h3{grid-column:2/-1}
+@media(max-width:700px){.st{grid-template-columns:2.4em minmax(0,1fr)}.st>div:last-child{grid-column:2}}
+.kpi{font-size:14px}.kpi b{display:block;font-size:13px;color:var(--mute);font-weight:600}
+.tag{display:inline-block;font-size:13px;padding:2px 9px;border-radius:99px;background:var(--soft);color:var(--pr);font-weight:600;margin:2px 4px 2px 0}
+.math{display:grid;gap:10px;margin-top:14px}
+.row{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) minmax(0,7em);gap:12px;align-items:center}
+.row div{height:26px;background:var(--line);border-radius:4px;overflow:hidden}
+.row i{display:block;height:100%;background:var(--pr)}
+.row:last-child i{background:var(--cm)}
+.row .n{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+@media(max-width:560px){.row{grid-template-columns:minmax(0,1fr) auto}.row div{grid-column:1/-1;order:3}}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));border-top:3px solid #fff}
+.step{padding:16px 16px 16px 0;margin-right:16px;border-right:1px solid rgba(255,255,255,.25)}
+.step:last-child{border-right:0}
+.step .q{font-weight:700;color:#d6e5f5;font-size:15px}
+.step .t{font-size:30px;font-weight:700;line-height:1.1;margin:2px 0 8px}
+@media(max-width:600px){.step{border-right:0;border-bottom:1px solid rgba(255,255,255,.25)}}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:24px}
+.grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:18px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:18px}
+.alt .card{border-color:transparent}
+.card .for{font-size:14px;color:var(--cm);font-weight:600;margin-bottom:6px}
+.cta{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+.brand{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;padding:14px max(5vw,16px);border-bottom:1px solid var(--line)}
+.logo{font-size:22px;font-weight:700;color:var(--pr);letter-spacing:-.01em}.logo b{color:var(--cm)}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:12px 22px;border-radius:10px;background:var(--cm);color:#fff;font-weight:700;text-decoration:none;font-size:17px}.btn:hover,.btn:focus-visible{outline:3px solid var(--pr);outline-offset:2px}
+.btn.sm{min-height:44px;padding:8px 16px;font-size:15px}
+.proof{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:18px;margin:18px 0 26px;padding:18px 0;border-block:1px solid var(--line)}
+.proof b{display:block;font-size:clamp(28px,3.4vw,40px);line-height:1;color:var(--pr)}.proof span{font-size:14px;color:var(--mute)}
+.cases{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+.case .cat{font-size:14px;color:var(--mute);font-weight:600}
+.case .res{font-size:30px;font-weight:700;color:var(--cm);line-height:1.05;margin:4px 0 2px}
+.case .sub{font-weight:600;margin-bottom:8px}
+.engine{margin-top:26px;background:var(--pr);color:#fff;border-radius:12px;padding:22px}
+.engine h3{color:#fff}.engine .row div{background:rgba(255,255,255,.2)}.engine .row i{background:#fff}.engine .row:last-child i{background:#ff8a92}
+.note{font-size:14px;color:var(--mute);margin-top:12px}
+</style>
+</head>
+<body>
+<header class="brand"><div class="logo">Click<b>Elevate</b></div><div style="display:flex;gap:14px;align-items:center;flex-wrap:wrap"><span class="small mute">TikTok Shop, Amazon and Meta ads agency</span><a class="btn sm" href="https://calendly.com/iftikharbuzdar39/new-meeting" target="_blank" rel="noopener">Book a call</a></div></header>
+
+<section class="band">
+ <div class="in hero">
+  <div>
+   <h1>One funnel that turns creator videos into sales on TikTok Shop, Amazon and your store</h1>
+   <p class="lead">Most brands run TikTok, Amazon and Meta as three separate efforts. At ClickElevate we run them as one funnel. Creators make people want the product, ads push the best videos further, and every channel catches the buyer wherever they decide to buy.</p>
+   <p><span class="tag">TikTok Shop</span><span class="tag">Affiliate creators</span><span class="tag">GMV Max ads</span><span class="tag">Amazon</span><span class="tag">Meta ads</span></p>
+  </div>
+  <div class="fun" id="fun" aria-label="Funnel with six stages"></div>
+ </div>
+</section>
+
+<nav><div class="scroll">
+ <a href="#results">Results</a><a href="#stages">The 6 stages</a><a href="#channels">How channels connect</a><a href="#math">Funnel math</a><a href="#plan">First 90 days</a><a href="#weekly">What you get</a><a href="#work">Ways to work together</a>
+</div></nav>
+
+<section class="band" id="results">
+ <div class="in">
+  <h2>Results: this funnel has already built multi-million-dollar TikTok Shops</h2>
+  <p class="mute">From shops our founder and team have managed over 4 years. Brand names are hidden to protect our clients; screen-recorded proof is available on a call.</p>
+  <div class="proof">
+   <div><b>400+</b><span>TikTok Shops worked on</span></div>
+   <div><b>$100M+</b><span>total sales across those shops</span></div>
+   <div><b>$25k</b><span>a day in ad budget managed at peak</span></div>
+   <div><b>4 years</b><span>on TikTok Shop, US and UK</span></div>
+  </div>
+  <div class="cases" id="caselist"></div>
+  <div class="engine">
+   <h3>The creator engine on one shop, over 12 months</h3>
+   <p style="color:#e8f0f9">Stage 2 at full scale: this is what "50 to 100 affiliates in month 1" grows into.</p>
+   <div class="math" id="enginerows"></div>
+  </div>
+ </div>
+</section>
+
+<section class="band alt" id="stages">
+ <div class="in">
+  <h2>The 6 stages: what we do at each one and the number we watch</h2>
+  <p class="mute">Each stage feeds the next. If a number drops, we fix that stage before we spend more on the ones below it.</p>
+  <div class="stages" id="stagelist"></div>
+ </div>
+</section>
+
+<section class="band" id="channels">
+ <div class="in">
+  <h2>How the channels connect: TikTok creates the demand, Amazon and Meta catch it</h2>
+  <p>People who see your product in a TikTok video often don't buy right away. Some search for it on Amazon, some visit your site, some come back later. Without the other two channels, those sales go to a competitor.</p>
+  <div class="chans" id="chans"></div>
+ </div>
+</section>
+
+<section class="band" id="math">
+ <div class="in grid2">
+  <div>
+   <h2>Funnel math: how 200 creator videos can turn into about $27k in sales</h2>
+   <p>This is a worked example for a $30 product. It shows how the numbers stack, not a promise. We set real targets after we see your product, price, margins and current numbers.</p>
+   <p>Every stage has its own lever. More affiliates means more videos. Better hooks mean more views. A stronger product card means more of those views turn into orders.</p>
+   <p class="note">Example figures: 200 videos, 5,000 average views, 1.5% of viewers open the product, 6% of those buy, $30 average order.</p>
+  </div>
+  <div class="math" id="mathrows"></div>
+ </div>
+</section>
+
+<section class="band blue" id="plan">
+ <div class="in">
+  <h2>The first 90 days: foundation, then traction, then scale</h2>
+  <p class="mute">Targets for a new or young shop. Your plan is built on your product, stock and ad budget.</p>
+  <div class="steps" id="plansteps"></div>
+ </div>
+</section>
+
+<section class="band alt" id="weekly">
+ <div class="in grid2">
+  <div>
+   <h2>What you get every week, and what we need from you</h2>
+   <p>You always know what happened, why, and what comes next. No guessing and no hidden numbers.</p>
+   <h3 style="margin-top:18px">From you</h3>
+   <ul>
+    <li>Access to your shop, and your Amazon and Meta accounts if they're included</li>
+    <li>Samples for creators (we agree the number up front)</li>
+    <li>Enough stock for the sales targets</li>
+    <li>An ad budget agreed for each month</li>
+    <li>One contact person who answers within a day</li>
+   </ul>
+  </div>
+  <div class="card"><h3>From us</h3><ul id="getlist"></ul></div>
+ </div>
+</section>
+
+<section class="band" id="work">
+ <div class="in">
+  <h2>Ways to work together: start with TikTok Shop, add channels as you grow</h2>
+  <div class="grid4" id="pkgs" style="margin-top:16px"></div>
+ </div>
+</section>
+
+<section class="band alt">
+ <div class="in cta">
+  <div>
+   <h2>Next step: a free 30-minute funnel review with ClickElevate</h2>
+   <p style="margin:0">We look at your shop, listings and current numbers, find the weakest stage, and show you what we'd fix first. You keep the notes whether you work with us or not.</p>
+  </div>
+  <div><a class="btn" href="https://calendly.com/iftikharbuzdar39/new-meeting" target="_blank" rel="noopener">Book your free funnel review</a><p class="small mute" style="margin:8px 0 0">calendly.com/iftikharbuzdar39/new-meeting</p></div>
+ </div>
+</section>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const S=[
+ {n:'Foundation',w:100,m:'Shop health, product card score',d:'Shop setup, product cards, pricing and offers',
+  do:['Shop setup or audit, account health and policies','Product cards: titles, images, video and keywords','Price, bundles and launch offers that leave room for commission'],
+  k:['Shop health score','Product card quality','Starting conversion rate']},
+ {n:'Creators',w:88,m:'Videos posted, active affiliates',d:'50 to 100 affiliates in month 1, free samples, commission',
+  do:['Find creators who already sell in your category','Send free samples to the best ones and offer 10 to 20% commission','Collect the content and the authorization codes to run it as ads'],
+  k:['Samples sent vs videos posted','Active affiliates','Affiliate sales']},
+ {n:'Content',w:76,m:'Views, hook rate',d:'At least 20 videos before ads go live',
+  do:['Brief creators on hooks and product claims that work','Test openings, angles and lengths, and keep the winners','LIVE sessions when the product suits it'],
+  k:['Views per video','Viewers who watch past 3 seconds','Click-through to product']},
+ {n:'Ads',w:64,m:'Return on ad spend',d:'GMV Max and the best creator videos as ads',
+  do:['Start ads in week 3 or 4, once proven videos exist','GMV Max campaigns, scaled up only while returns hold','Meta ads to send buyers to your store or Amazon'],
+  k:['Return on ad spend','Cost per order','Ad share of total sales']},
+ {n:'Conversion',w:52,m:'Conversion rate, order value',d:'Reviews, offers, flash deals and bundles',
+  do:['Get the first reviews in early','Flash deals, vouchers and bundles to lift order value','Fix the product card wherever buyers drop off'],
+  k:['Conversion rate','Average order value','Review rating']},
+ {n:'Retention',w:40,m:'Repeat buyers, Amazon sales',d:'Repeat buyers, Amazon and retargeting',
+  do:['Fast customer service and fewer returns','Retarget past viewers and buyers on Meta','Catch TikTok-driven searches on Amazon'],
+  k:['Repeat purchase rate','Return rate','Sales outside TikTok']}];
+const shade=i=>`color-mix(in srgb, #0b4f8a ${100-i*11}%, #c1121f ${i*11}%)`;
+$('fun').innerHTML=S.map((s,i)=>`<div class="lay" style="width:${s.w}%;background:${shade(i)}"><b>${i+1}. ${s.n}</b><small>${s.d}</small><span>Tracks: ${s.m}</span></div>`).join('');
+$('stagelist').innerHTML=S.map((s,i)=>`<div class="st"><div class="k">${i+1}</div><div><h3>${s.n}</h3><ul>${s.do.map(x=>`<li>${x}</li>`).join('')}</ul></div><div class="kpi"><b>What we track</b>${s.k.join('<br>')}</div></div>`).join('');
+
+const CS=[
+ ['Energy drink','$0 to about $3M','in the first year',['$1.5M of it from affiliate creators','Peak month: $530k','Average order: $40'],'Creators + ads'],
+ ['New drink brand','$5k to $140k a month','in 6 months',['Full A to Z shop management','Affiliates, UGC and GMV Max ads','Ad budget scaled to $4k a day'],'Full funnel'],
+ ['Health supplement','About $6M','in one year',['Peak month: about $500k','Average order: $35','Built step by step over 18 months'],'Full funnel'],
+ ['Games','$3.5M','in one year',['$2.2M from affiliate creators','Over 60% of sales from creators'],'Creators'],
+ ['Pet brand','$1.63M','in creator sales',['51 creators posting every day','29 creators making sales'],'Creators'],
+ ['Skincare','70% of sales','from affiliates',['$443k in sales through affiliate marketing'],'Creators']];
+$('caselist').innerHTML=CS.map(c=>`<div class="card case"><div class="cat">${c[0]} · ${c[4]}</div><div class="res">${c[1]}</div><div class="sub">${c[2]}</div><ul class="small">${c[3].map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+const EN=[['Collab invites sent',1300000,'1.3M'],['Sample requests',61000,'61k'],['Creators approved',12948,'12,948'],['Videos posted',27576,'27,576'],['Views',72000000,'72M+'],['Creator sales',1600000,'$1.6M']];
+$('enginerows').innerHTML=EN.map(m=>`<div class="row"><span>${m[0]}</span><div><i style="width:${Math.log10(m[1])/8*100}%"></i></div><span class="n">${m[2]}</span></div>`).join('')+'<p class="note" style="margin:0;color:#d6e5f5">Log scale, so every step stays visible.</p>';
+const C=[
+ ['Creates demand','TikTok Shop','Creators and ads put the product in front of millions of people, and many buy inside the app.'],
+ ['Captures search','Amazon','Viewers who prefer Amazon search for the product. Strong listings and ads catch them, not a copycat.'],
+ ['Brings them back','Meta ads','Retargets people who watched or visited, using the best TikTok videos, and sends them to your store or Amazon.']];
+$('chans').innerHTML=C.map(c=>`<div class="ch"><div class="r">${c[0]}</div><div class="big">${c[1]}</div><p style="margin:0">${c[2]}</p></div>`).join('');
+
+const M=[['Creator videos',200,'200'],['Views',1000000,'1,000,000'],['Product page visits',15000,'15,000'],['Orders',900,'900'],['Sales',27000,'$27,000']];
+const lg=v=>Math.log10(v);
+$('mathrows').innerHTML=M.map(m=>`<div class="row"><span>${m[0]}</span><div><i style="width:${lg(m[1])/6*100}%"></i></div><span class="n">${m[2]}</span></div>`).join('')+'<p class="note" style="margin:0">Bars use a log scale so every stage stays visible.</p>';
+
+const P=[
+ ['Month 1','Foundation','Up to $1k in sales',['Listings, reviews, competitor research','50 to 100 affiliates, samples out','20 videos before ads','Ads start in week 3 or 4']],
+ ['Month 2','Traction','$3k to $5k in sales',['About 100 active affiliates','Ads live, about $1k budget','Building sales history and brand']],
+ ['Month 3','Scale','$10k to $15k in sales',['200 to 300 videos in total','About $1.5k ad budget','More spend as results come in']]];
+$('plansteps').innerHTML=P.map(p=>`<div class="step"><div class="q">${p[0]}</div><div class="t">${p[1]}</div><p style="margin:0 0 8px;font-weight:600">${p[2]}</p><ul class="small">${p[3].map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+
+const G=['Weekly report: sales, ad returns, affiliates and videos','A list of what we did and what we change next week','A monthly call on results and the next month\'s targets','The best creator videos, saved for your own use','A shared dashboard you can check any time'];
+$('getlist').innerHTML=G.map(g=>`<li>${g}</li>`).join('');
+
+const K=[
+ ['TikTok Shop A to Z','Brands starting or fixing TikTok Shop','Stages 1 to 5 on TikTok Shop: shop, affiliates, content, GMV Max and conversion'],
+ ['TikTok Shop + Amazon','Brands already selling on Amazon','Everything above, plus Amazon listings and ads to catch TikTok-driven searches'],
+ ['TikTok Shop + Meta','Shopify brands','Everything above, plus Meta ads using the best creator videos'],
+ ['Full funnel','Brands ready to scale','All three channels run as one funnel, with one report and one team']];
+$('pkgs').innerHTML=K.map(k=>`<div class="card"><div class="for">${k[1]}</div><h3>${k[0]}</h3><p class="small" style="margin:0">${k[2]}</p></div>`).join('');
+}
+</script>
+<footer class="band small mute"><div class="in">ClickElevate · TikTok Shop, Amazon and Meta ads for e-commerce brands. Figures on this page are examples and targets, not guaranteed results.</div></footer>
+</body>
+</html>
